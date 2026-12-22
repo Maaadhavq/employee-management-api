@@ -47,6 +47,7 @@ It runs locally without any AWS setup.
    ```bash
    pip install -r requirements.txt
    ```
+   *(Supported Python versions: 3.12, 3.13, 3.14)*
 
 2. **Set up PostgreSQL**
    * Make sure you have PostgreSQL running locally (port 5432).
